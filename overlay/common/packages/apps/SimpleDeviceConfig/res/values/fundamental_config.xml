@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 FundamentalOS
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <!--
+        Product-level flags (FundamentalOS SimpleDeviceConfig fork), applied
+        after the device tree's configs_device. Only for values that must
+        differ from the stock device overlay.
+    -->
+    <string-array name="configs_product">
+        <!--
+            Now Playing on-demand search. Keep the stock "Enhance Now Playing"
+            opt-in presentation (use_new_opt_in_flow), but turn the search
+            button on by default (classic_enabled_by_default only sets the
+            default of ASI's on_demand_switch preference) and drop the
+            "search button is being set up" warning card.
+        -->
+        <item>device_personalization_services/NowPlaying__ambient_music_on_demand_search_use_new_opt_in_flow=true</item>
+        <item>device_personalization_services/NowPlaying__ambient_music_on_demand_classic_enabled_by_default=true</item>
+        <item>device_personalization_services/NowPlaying__on_demand_fingerprinter_being_setup_warning=false</item>
+    </string-array>
+</resources>
