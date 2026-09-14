@@ -59,6 +59,11 @@ endif
 PRODUCT_COPY_FILES += \
     vendor/fundamental/common/config/permissions/fundamental-sysconfig.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/fundamental-sysconfig.xml
 
+# FundamentalOS: pre-grant location to the inline Weather app (smartspace weather
+# source) so it works out of the box without a runtime permission dialog.
+PRODUCT_COPY_FILES += \
+    vendor/fundamental/common/config/permissions/default-permissions-fundamentalweather.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/default-permissions-fundamentalweather.xml
+
 # FundamentalOS init rc file
 PRODUCT_COPY_FILES += \
     vendor/fundamental/common/prebuilt/common/etc/init/init.fundamental-system_ext.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.fundamental-system_ext.rc
