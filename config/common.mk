@@ -249,3 +249,9 @@ PRODUCT_COPY_FILES += \
 
 # FundamentalOS keybox fetch service
 PRODUCT_PACKAGES += FundamentalForge
+
+# FundamentalOS: ASI Alt on-device intelligence (SmartspaceService host) plus the
+# Fundamental Weather app it sources weather from, replacing ASI as the smartspace provider.
+PRODUCT_PACKAGES += \
+    FundamentalIntelligence \
+    Weather
