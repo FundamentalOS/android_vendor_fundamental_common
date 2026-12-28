@@ -248,13 +248,6 @@ include vendor/fundamental/common/config/version.mk
 
 -include $(WORKSPACE)/build_env/image-auto-bits.mk
 
-# FundamentalOS: create the Play Integrity forge config dir (/data/misc/fundamental) at boot
-PRODUCT_COPY_FILES += \
-    vendor/fundamental/common/prebuilt/common/etc/init/fundamental_integrity.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/fundamental_integrity.rc
-
-# FundamentalOS keybox fetch service
-PRODUCT_PACKAGES += FundamentalForge
-
 # FundamentalOS: ASI Alt on-device intelligence (SmartspaceService host) plus the
 # Fundamental Weather app it sources weather from, replacing ASI as the smartspace provider.
 PRODUCT_PACKAGES += \
