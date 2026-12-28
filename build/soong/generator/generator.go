@@ -114,6 +114,7 @@ func (g *Module) GeneratedDeps() android.Paths {
 }
 
 func (g *Module) DepsMutator(ctx android.BottomUpMutatorContext) {
+	ctx.AddHostToolDependencies("sbox")
 	android.ExtractSourcesDeps(ctx, g.properties.Dep_files)
 	android.ExtractSourcesDeps(ctx, g.properties.Tool_files)
 	if g, ok := ctx.Module().(*Module); ok {
