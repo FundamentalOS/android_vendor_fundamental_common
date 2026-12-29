@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.surfaceflinger.flags"
+  name: "blur_outline_regions"
+  state: ENABLED
+  permission: READ_ONLY
+}
