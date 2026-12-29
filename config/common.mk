@@ -114,6 +114,9 @@ PRODUCT_PACKAGES += \
 # without the prebuilt repo still builds.
 $(call inherit-product-if-exists, packages/apps/SystemUIClocks/clocks.mk)
 
+# The clocks of our own lock screen, each in an app of its own.
+$(call inherit-product, packages/apps/FundamentalClocks/clocks.mk)
+
 # Enforce privapp-permissions whitelist
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.control_privapp_permissions=enforce
