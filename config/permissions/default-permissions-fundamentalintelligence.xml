@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The FundamentalOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<exceptions>
+    <!-- FundamentalIntelligence shows the next event on the lock screen. It has no
+         UI of its own that could ask for the permission. -->
+    <exception package="org.fundamentalos.intelligence">
+        <permission name="android.permission.READ_CALENDAR" fixed="false"/>
+    </exception>
+</exceptions>
