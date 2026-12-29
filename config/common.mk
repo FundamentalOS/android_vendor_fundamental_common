@@ -275,4 +275,5 @@ include vendor/fundamental/common/config/version.mk
 # Fundamental Weather app it sources weather from, replacing ASI as the smartspace provider.
 PRODUCT_PACKAGES += \
     FundamentalIntelligence \
+    FundamentalThemePicker \
     Weather
