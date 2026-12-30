@@ -49,6 +49,10 @@ PRODUCT_PRODUCT_PROPERTIES += \
 endif
 endif
 
+# Decides about adb root, whatever ro.debuggable is. Off until it is switched on in the settings.
+PRODUCT_PACKAGES += \
+    adb_root
+
 ifeq ($(TARGET_BUILD_VARIANT),eng)
 # Disable ADB authentication
 PRODUCT_SYSTEM_EXT_PROPERTIES += ro.adb.secure=0
