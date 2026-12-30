@@ -33,6 +33,7 @@ $(call inherit-product-if-exists, external/google-fonts/google-sans-flex/fonts.m
 PRODUCT_PACKAGES += \
     fonts_customization.xml \
     FontFundamentalSansOverlay \
+    FundamentalNumerals.otf \
     FundamentalSans.ttf \
     FundamentalSans-Italic.ttf
 

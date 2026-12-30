@@ -27,6 +27,18 @@
     </family>
     <alias name="fundamental-sans-display-medium" to="fundamental-sans-display" weight="500"/>
 
+    <!-- Digits for clocks. "pnum" gives them their own widths. -->
+    <family customizationType="new-named-family" name="fundamental-numerals" fallback="sans-serif">
+        <font style="normal" supportedAxes="wght">FundamentalNumerals.otf
+            <axis tag="ROND" stylevalue="0"/>
+        </font>
+    </family>
+    <family customizationType="new-named-family" name="fundamental-numerals-rounded" fallback="sans-serif">
+        <font style="normal" supportedAxes="wght">FundamentalNumerals.otf
+            <axis tag="ROND" stylevalue="100"/>
+        </font>
+    </family>
+
     <family customizationType="new-named-family" name="google-sans">
         <font weight="400" style="normal">GoogleSansFlex-Regular.ttf
             <axis tag="GRAD" stylevalue="0"/>
