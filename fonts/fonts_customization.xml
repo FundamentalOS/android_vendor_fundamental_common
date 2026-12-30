@@ -27,14 +27,14 @@
     </family>
     <alias name="fundamental-sans-display-medium" to="fundamental-sans-display" weight="500"/>
 
-    <!-- Digits for clocks. "pnum" gives them their own widths. -->
-    <family customizationType="new-named-family" name="fundamental-numerals" fallback="sans-serif">
-        <font style="normal" supportedAxes="wght">FundamentalNumerals.otf
-            <axis tag="ROND" stylevalue="0"/>
+    <!-- With round ends, for the time, the battery and what stands beside them in the status bar -->
+    <family customizationType="new-named-family" name="fundamental-sans-rounded">
+        <font style="normal" supportedAxes="wght">FundamentalSans.ttf
+            <axis tag="opsz" stylevalue="14"/>
+            <axis tag="ROND" stylevalue="100"/>
         </font>
-    </family>
-    <family customizationType="new-named-family" name="fundamental-numerals-rounded" fallback="sans-serif">
-        <font style="normal" supportedAxes="wght">FundamentalNumerals.otf
+        <font style="italic" supportedAxes="wght">FundamentalSans-Italic.ttf
+            <axis tag="opsz" stylevalue="14"/>
             <axis tag="ROND" stylevalue="100"/>
         </font>
     </family>
