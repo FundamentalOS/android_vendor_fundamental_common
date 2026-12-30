@@ -1,17 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
      SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-FileCopyrightText: FundamentalOS
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- Name of a font family to use for body text. -->
-    <string name="config_bodyFontFamily" translatable="false">google-sans-flex</string>
+    <string name="config_bodyFontFamily" translatable="false">sans-serif</string>
     <!-- Name of a font family to use for medium body text. -->
-    <string name="config_bodyFontFamilyMedium" translatable="false">google-sans-flex-medium</string>
+    <string name="config_bodyFontFamilyMedium" translatable="false">sans-serif-medium</string>
     <!-- Name of a font family to use for headlines. If empty, falls back to platform default -->
-    <string name="config_headlineFontFamily" translatable="false">google-sans-flex</string>
+    <string name="config_headlineFontFamily" translatable="false">fundamental-sans-display</string>
     <!-- Name of the font family used for system surfaces where the font should use medium weight -->
-    <string name="config_headlineFontFamilyMedium" translatable="false">google-sans-flex-medium</string>
+    <string name="config_headlineFontFamilyMedium" translatable="false">fundamental-sans-display-medium</string>
     <!-- Name of the font family to use in the default lockscreen clock -->
-    <string name="config_clockFontFamily" translatable="false">google-sans-flex-clock</string>
+    <string name="config_clockFontFamily" translatable="false">fundamental-sans-display</string>
 </resources>
