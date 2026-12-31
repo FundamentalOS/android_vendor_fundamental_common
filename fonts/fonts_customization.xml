@@ -150,199 +150,195 @@
     <alias name="google-sans-flex-medium" to="google-sans-flex" weight="500"/>
     <alias name="google-sans-flex-bold" to="google-sans-flex" weight="700"/>
 
-    <!-- baseline -->
-    <!-- display -->
-    <family customizationType="new-named-family" name="variable-display-large" fallback="sans-serif">
-        <font style="normal" weight="400">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="400"/>
-            <axis tag="opsz" stylevalue="32"/>
+    <!-- Material's text styles are names for these families. With only one weight in a family, the system draws bold
+         text by making the outlines thicker. The ones for medium and semibold styles have no lighter weights, because
+         some of those who use them ask for the regular one and expect the weight of the style. -->
+    <family customizationType="new-named-family" name="fundamental-sans-16" fallback="sans-serif">
+        <font style="normal" supportedAxes="wght">FundamentalSans.ttf
+            <axis tag="opsz" stylevalue="16"/>
+        </font>
+        <font style="italic" supportedAxes="wght">FundamentalSans-Italic.ttf
+            <axis tag="opsz" stylevalue="16"/>
         </font>
     </family>
-    <family customizationType="new-named-family" name="variable-display-medium" fallback="sans-serif">
-        <font style="normal" weight="400">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="400"/>
-            <axis tag="opsz" stylevalue="32"/>
+    <family customizationType="new-named-family" name="fundamental-sans-22" fallback="sans-serif">
+        <font style="normal" supportedAxes="wght">FundamentalSans.ttf
+            <axis tag="opsz" stylevalue="22"/>
         </font>
-    </family>
-    <family customizationType="new-named-family" name="variable-display-small" fallback="sans-serif">
-        <font style="normal" weight="400">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="400"/>
-            <axis tag="opsz" stylevalue="32"/>
-        </font>
-    </family>
-    <!-- headline -->
-    <family customizationType="new-named-family" name="variable-headline-large" fallback="sans-serif">
-        <font style="normal" weight="400">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="400"/>
-            <axis tag="opsz" stylevalue="32"/>
-        </font>
-    </family>
-    <family customizationType="new-named-family" name="variable-headline-medium" fallback="sans-serif">
-        <font style="normal" weight="400">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="400"/>
-            <axis tag="opsz" stylevalue="28"/>
-        </font>
-    </family>
-    <family customizationType="new-named-family" name="variable-headline-small" fallback="sans-serif">
-        <font style="normal" weight="400">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="400"/>
-            <axis tag="opsz" stylevalue="24"/>
-        </font>
-    </family>
-    <!-- title -->
-    <family customizationType="new-named-family" name="variable-title-large" fallback="sans-serif">
-        <font style="normal" weight="400">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="400"/>
+        <font style="italic" supportedAxes="wght">FundamentalSans-Italic.ttf
             <axis tag="opsz" stylevalue="22"/>
         </font>
     </family>
-    <family customizationType="new-named-family" name="variable-title-medium" fallback="sans-serif">
-        <font style="normal" weight="500">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="500"/>
-            <axis tag="opsz" stylevalue="16"/>
+    <family customizationType="new-named-family" name="fundamental-sans-24" fallback="sans-serif">
+        <font style="normal" supportedAxes="wght">FundamentalSans.ttf
+            <axis tag="opsz" stylevalue="24"/>
         </font>
-    </family>
-    <family customizationType="new-named-family" name="variable-title-small" fallback="sans-serif">
-        <font style="normal" weight="500">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="500"/>
-            <axis tag="opsz" stylevalue="14"/>
-        </font>
-    </family>
-    <!-- label -->
-    <family customizationType="new-named-family" name="variable-label-large" fallback="sans-serif">
-        <font style="normal" weight="500">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="500"/>
-            <axis tag="opsz" stylevalue="14"/>
-        </font>
-    </family>
-    <family customizationType="new-named-family" name="variable-label-medium" fallback="sans-serif">
-        <font style="normal" weight="500">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="500"/>
-            <axis tag="opsz" stylevalue="14"/>
-        </font>
-    </family>
-    <family customizationType="new-named-family" name="variable-label-small" fallback="sans-serif">
-        <font style="normal" weight="500">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="500"/>
-            <axis tag="opsz" stylevalue="14"/>
-        </font>
-    </family>
-    <!-- body -->
-    <family customizationType="new-named-family" name="variable-body-large" fallback="sans-serif">
-        <font style="normal" weight="400">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="400"/>
-            <axis tag="opsz" stylevalue="16"/>
-        </font>
-    </family>
-    <family customizationType="new-named-family" name="variable-body-medium" fallback="sans-serif">
-        <font style="normal" weight="400">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="400"/>
-            <axis tag="opsz" stylevalue="14"/>
-        </font>
-    </family>
-    <family customizationType="new-named-family" name="variable-body-small" fallback="sans-serif">
-        <font style="normal" weight="400">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="400"/>
-            <axis tag="opsz" stylevalue="14"/>
-        </font>
-    </family>
-
-    <!-- emphasized -->
-    <!-- display -->
-    <family customizationType="new-named-family" name="variable-display-large-emphasized" fallback="sans-serif">
-        <font style="normal" weight="600">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="600"/>
-            <axis tag="opsz" stylevalue="32"/>
-        </font>
-    </family>
-    <family customizationType="new-named-family" name="variable-display-medium-emphasized" fallback="sans-serif">
-        <font style="normal" weight="600">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="600"/>
-            <axis tag="opsz" stylevalue="32"/>
-        </font>
-    </family>
-    <family customizationType="new-named-family" name="variable-display-small-emphasized" fallback="sans-serif">
-        <font style="normal" weight="600">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="600"/>
-            <axis tag="opsz" stylevalue="32"/>
-        </font>
-    </family>
-    <!-- headline -->
-    <family customizationType="new-named-family" name="variable-headline-large-emphasized" fallback="sans-serif">
-        <font style="normal" weight="600">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="600"/>
-            <axis tag="opsz" stylevalue="32"/>
-        </font>
-    </family>
-    <family customizationType="new-named-family" name="variable-headline-medium-emphasized" fallback="sans-serif">
-        <font style="normal" weight="600">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="600"/>
-            <axis tag="opsz" stylevalue="28"/>
-        </font>
-    </family>
-    <family customizationType="new-named-family" name="variable-headline-small-emphasized" fallback="sans-serif">
-        <font style="normal" weight="600">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="600"/>
+        <font style="italic" supportedAxes="wght">FundamentalSans-Italic.ttf
             <axis tag="opsz" stylevalue="24"/>
         </font>
     </family>
-    <!-- title -->
-    <family customizationType="new-named-family" name="variable-title-large-emphasized" fallback="sans-serif">
+    <family customizationType="new-named-family" name="fundamental-sans-32" fallback="sans-serif">
+        <font style="normal" supportedAxes="wght">FundamentalSans.ttf
+            <axis tag="opsz" stylevalue="32"/>
+        </font>
+        <font style="italic" supportedAxes="wght">FundamentalSans-Italic.ttf
+            <axis tag="opsz" stylevalue="32"/>
+        </font>
+    </family>
+    <family customizationType="new-named-family" name="fundamental-sans-14-medium" fallback="sans-serif">
+        <font style="normal" weight="500">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="500"/>
+            <axis tag="opsz" stylevalue="14"/>
+        </font>
+        <font style="normal" weight="600">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="600"/>
+            <axis tag="opsz" stylevalue="14"/>
+        </font>
+        <font style="normal" weight="700">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="700"/>
+            <axis tag="opsz" stylevalue="14"/>
+        </font>
+        <font style="normal" weight="800">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="800"/>
+            <axis tag="opsz" stylevalue="14"/>
+        </font>
+    </family>
+    <family customizationType="new-named-family" name="fundamental-sans-16-medium" fallback="sans-serif">
+        <font style="normal" weight="500">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="500"/>
+            <axis tag="opsz" stylevalue="16"/>
+        </font>
+        <font style="normal" weight="600">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="600"/>
+            <axis tag="opsz" stylevalue="16"/>
+        </font>
+        <font style="normal" weight="700">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="700"/>
+            <axis tag="opsz" stylevalue="16"/>
+        </font>
+        <font style="normal" weight="800">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="800"/>
+            <axis tag="opsz" stylevalue="16"/>
+        </font>
+    </family>
+    <family customizationType="new-named-family" name="fundamental-sans-22-medium" fallback="sans-serif">
         <font style="normal" weight="500">FundamentalSans.ttf
             <axis tag="wght" stylevalue="500"/>
             <axis tag="opsz" stylevalue="22"/>
         </font>
+        <font style="normal" weight="600">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="600"/>
+            <axis tag="opsz" stylevalue="22"/>
+        </font>
+        <font style="normal" weight="700">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="700"/>
+            <axis tag="opsz" stylevalue="22"/>
+        </font>
+        <font style="normal" weight="800">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="800"/>
+            <axis tag="opsz" stylevalue="22"/>
+        </font>
     </family>
-    <family customizationType="new-named-family" name="variable-title-medium-emphasized" fallback="sans-serif">
+    <family customizationType="new-named-family" name="fundamental-sans-14-semibold" fallback="sans-serif">
+        <font style="normal" weight="600">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="600"/>
+            <axis tag="opsz" stylevalue="14"/>
+        </font>
+        <font style="normal" weight="700">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="700"/>
+            <axis tag="opsz" stylevalue="14"/>
+        </font>
+        <font style="normal" weight="800">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="800"/>
+            <axis tag="opsz" stylevalue="14"/>
+        </font>
+    </family>
+    <family customizationType="new-named-family" name="fundamental-sans-16-semibold" fallback="sans-serif">
         <font style="normal" weight="600">FundamentalSans.ttf
             <axis tag="wght" stylevalue="600"/>
             <axis tag="opsz" stylevalue="16"/>
         </font>
-    </family>
-    <family customizationType="new-named-family" name="variable-title-small-emphasized" fallback="sans-serif">
-        <font style="normal" weight="600">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="600"/>
-            <axis tag="opsz" stylevalue="14"/>
+        <font style="normal" weight="700">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="700"/>
+            <axis tag="opsz" stylevalue="16"/>
         </font>
-    </family>
-    <!-- label -->
-    <family customizationType="new-named-family" name="variable-label-large-emphasized" fallback="sans-serif">
-        <font style="normal" weight="600">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="600"/>
-            <axis tag="opsz" stylevalue="14"/>
-        </font>
-    </family>
-    <family customizationType="new-named-family" name="variable-label-medium-emphasized" fallback="sans-serif">
-        <font style="normal" weight="600">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="600"/>
-            <axis tag="opsz" stylevalue="14"/>
-        </font>
-    </family>
-    <family customizationType="new-named-family" name="variable-label-small-emphasized" fallback="sans-serif">
-        <font style="normal" weight="600">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="600"/>
-            <axis tag="opsz" stylevalue="14"/>
-        </font>
-    </family>
-    <!-- body -->
-    <family customizationType="new-named-family" name="variable-body-large-emphasized" fallback="sans-serif">
-        <font style="normal" weight="500">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="500"/>
+        <font style="normal" weight="800">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="800"/>
             <axis tag="opsz" stylevalue="16"/>
         </font>
     </family>
-    <family customizationType="new-named-family" name="variable-body-medium-emphasized" fallback="sans-serif">
-        <font style="normal" weight="500">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="500"/>
-            <axis tag="opsz" stylevalue="14"/>
+    <family customizationType="new-named-family" name="fundamental-sans-24-semibold" fallback="sans-serif">
+        <font style="normal" weight="600">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="600"/>
+            <axis tag="opsz" stylevalue="24"/>
+        </font>
+        <font style="normal" weight="700">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="700"/>
+            <axis tag="opsz" stylevalue="24"/>
+        </font>
+        <font style="normal" weight="800">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="800"/>
+            <axis tag="opsz" stylevalue="24"/>
         </font>
     </family>
-    <family customizationType="new-named-family" name="variable-body-small-emphasized" fallback="sans-serif">
-        <font style="normal" weight="500">FundamentalSans.ttf
-            <axis tag="wght" stylevalue="500"/>
-            <axis tag="opsz" stylevalue="14"/>
+    <family customizationType="new-named-family" name="fundamental-sans-28-semibold" fallback="sans-serif">
+        <font style="normal" weight="600">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="600"/>
+            <axis tag="opsz" stylevalue="28"/>
+        </font>
+        <font style="normal" weight="700">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="700"/>
+            <axis tag="opsz" stylevalue="28"/>
+        </font>
+        <font style="normal" weight="800">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="800"/>
+            <axis tag="opsz" stylevalue="28"/>
         </font>
     </family>
+    <family customizationType="new-named-family" name="fundamental-sans-32-semibold" fallback="sans-serif">
+        <font style="normal" weight="600">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="600"/>
+            <axis tag="opsz" stylevalue="32"/>
+        </font>
+        <font style="normal" weight="700">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="700"/>
+            <axis tag="opsz" stylevalue="32"/>
+        </font>
+        <font style="normal" weight="800">FundamentalSans.ttf
+            <axis tag="wght" stylevalue="800"/>
+            <axis tag="opsz" stylevalue="32"/>
+        </font>
+    </family>
+    <alias name="variable-display-large" to="fundamental-sans-32"/>
+    <alias name="variable-display-medium" to="fundamental-sans-32"/>
+    <alias name="variable-display-small" to="fundamental-sans-32"/>
+    <alias name="variable-headline-large" to="fundamental-sans-32"/>
+    <alias name="variable-headline-medium" to="fundamental-sans-display"/>
+    <alias name="variable-headline-small" to="fundamental-sans-24"/>
+    <alias name="variable-title-large" to="fundamental-sans-22"/>
+    <alias name="variable-title-medium" to="fundamental-sans-16-medium"/>
+    <alias name="variable-title-small" to="fundamental-sans-14-medium"/>
+    <alias name="variable-label-large" to="fundamental-sans-14-medium"/>
+    <alias name="variable-label-medium" to="fundamental-sans-14-medium"/>
+    <alias name="variable-label-small" to="fundamental-sans-14-medium"/>
+    <alias name="variable-body-large" to="fundamental-sans-16"/>
+    <alias name="variable-body-medium" to="sans-serif"/>
+    <alias name="variable-body-small" to="sans-serif"/>
+    <alias name="variable-display-large-emphasized" to="fundamental-sans-32-semibold"/>
+    <alias name="variable-display-medium-emphasized" to="fundamental-sans-32-semibold"/>
+    <alias name="variable-display-small-emphasized" to="fundamental-sans-32-semibold"/>
+    <alias name="variable-headline-large-emphasized" to="fundamental-sans-32-semibold"/>
+    <alias name="variable-headline-medium-emphasized" to="fundamental-sans-28-semibold"/>
+    <alias name="variable-headline-small-emphasized" to="fundamental-sans-24-semibold"/>
+    <alias name="variable-title-large-emphasized" to="fundamental-sans-22-medium"/>
+    <alias name="variable-title-medium-emphasized" to="fundamental-sans-16-semibold"/>
+    <alias name="variable-title-small-emphasized" to="fundamental-sans-14-semibold"/>
+    <alias name="variable-label-large-emphasized" to="fundamental-sans-14-semibold"/>
+    <alias name="variable-label-medium-emphasized" to="fundamental-sans-14-semibold"/>
+    <alias name="variable-label-small-emphasized" to="fundamental-sans-14-semibold"/>
+    <alias name="variable-body-large-emphasized" to="fundamental-sans-16-medium"/>
+    <alias name="variable-body-medium-emphasized" to="fundamental-sans-14-medium"/>
+    <alias name="variable-body-small-emphasized" to="fundamental-sans-14-medium"/>
 
     <family customizationType="new-named-family" name="google-sans-medium">
         <font weight="500" style="normal">GoogleSansFlex-Regular.ttf
